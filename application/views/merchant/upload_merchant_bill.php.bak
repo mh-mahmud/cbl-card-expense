@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title><?php echo $this->webspice->settings()->domain_name; ?>: Option</title>
+	<meta name="keywords" content="" />
+	<meta name="description" content="" />
+	
+	<?php include(APPPATH."views/global.php"); ?>
+</head>
+
+<body>
+	<div id="wrapper">
+		<div><?php include(APPPATH."views/header.php"); ?></div>
+		
+		<div id="page_manage_option" class="main_container page_identifier">
+			<div class="page_caption">Upload Card Personalization Expenditure</div>
+			<div class="page_body table-responsive">
+			<br />
+
+<!--				<div class="row">
+					<div class="col-md-12">
+
+						<div class="col-md-2">
+							Date: <label><?php echo date("Y-m-d"); ?></label>
+						</div>
+
+						<div class="col-md-4">
+							<div class="col-md-5" style="padding-right:0;width:100px">
+								<span style="font-size:14px">Select Head: </span>
+							</div>
+							<div class="col-md-7" style="padding-left:0;padding-bottom:0;margin:0">
+								<select class="form-control">
+									<option value="">Select one</option>
+									<option value="Credit-Visa-EMS">Credit-Visa-EMS</option>
+									<option value="Credit-Visa-Platinum">Credit-Visa-Platinum</option>
+									<option value="Credit-Visa-Green">Credit-Visa-Green</option>
+								</select>
+							</div>
+						</div>
+
+						<div class="col-md-2">
+							<div class="col-md-3" style="padding:0;">
+								<span style="font-size:14px">Type: </span>
+							</div>
+							<div class="col-md-9" style="padding:0;margin:0;width:70px;">
+								<input type="text" class="form-control" readonly value="Fixed" />
+							</div>
+						</div>
+
+						<div class="col-md-4">
+							<div class="col-md-3" style="padding:0;width:100px;">
+								<span style="font-size:14px">Total Amount: </span>
+							</div>
+							<div class="col-md-9" style="padding:0;margin:0;width:130px">
+								<input type="text" readonly class="form-control" value="1000">
+							</div>
+						</div>
+
+					</div>
+				</div> -->
+			<br>
+			<br>
+				<div class="custom_grid_table" style="overflow:scroll">
+					<table class="table table-bordered table-striped new_table_sm">
+						<tr>
+							<th>SL</th>
+							<th style="min-width:120px">Date</th>
+							<th style="min-width:120px">Merchant Name</th>
+							<th style="min-width:140px">Client Name</th>
+							<th style="min-width:120px">Client ID</th>
+							<th style="min-width:80px">Card Number</th>
+							<th style="min-width:80px">Invoice NO</th>
+							<th style="min-width:80px">Bill Amount</th>
+							<th style="min-width:80px">Remarks</th>
+							<th></th>
+						</tr>
+						<?php //$i=1; foreach($get_record as $k=>$v): ?>
+						<tr>
+							<td>1</td>
+							<td>21/11/2015</td>
+							<td>The westin Dhaka</td>
+							<td>MIRZA SADI</td>
+							<td>4267</td>
+							<td>2443</td>
+							<td>140094123</td>
+							<td>5445</td>
+							<td>
+							<button type="button" class="btn btn-danger">Edit</button>
+							</td>
+						</tr>
+						<?php //$i++; endforeach; ?>
+					</table>
+				</div>
+
+				<div class="section_left">
+						
+						<div class="col-md-8" style="margin:0px 0 10px 0;padding:0;">
+							<div class="col-md-2" style="padding:0;width:85px;"><input class="btn btn-success" type="submit" name="submit" value="&nbsp;Submit&nbsp;" /></div>
+							<div class="col-md-2" style="padding:0px;width:85px;"><a href="<?php //echo $url_prefix; ?>" class="btn btn-danger" type="submit" name="cancel" value="Cancel" />&nbsp;Cancel&nbsp;</a></div>
+							<div class="col-md-2" style="padding:0;"><a href="<?php //echo $url_prefix; ?>manage_international_lounge" class="btn btn-primary" type="submit" name="submit" value="Manage" />&nbsp;Upload Excel&nbsp;</a></div>
+						</div>
+						
+
+						
+						
+					</div>
+				
+				<div id="pagination"><?php //echo $pager; ?><div class="float_clear_full">&nbsp;</div></div>
+				
+			</div><!--end .page_body-->
+
+		</div>
+		
+		<div id="footer_container"><?php include(APPPATH."views/footer.php"); ?></div>
+	</div>
+</body>
+</html>

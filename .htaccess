@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /cbl.card/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /cbl.card/index.php [L]
+

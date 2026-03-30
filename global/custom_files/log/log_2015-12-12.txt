@@ -1,0 +1,16 @@
+Login_success~1~2015-12-12 12:22:57
+Signed_out~1~2015-12-12 04:19:32
+Signed_out~1~2015-12-12 04:19:32
+Signed_out~1~2015-12-12 04:19:32
+Signed_out~1~2015-12-12 04:19:32
+Signed_out~AMBIGUOUS~2015-12-12 04:19:35
+Unauthorized_access~AMBIGUOUS~2015-12-12 04:21:35
+Unauthorized_access~AMBIGUOUS~2015-12-12 04:21:44
+Unauthorized_access~AMBIGUOUS~2015-12-12 04:27:44
+Unauthorized_access~AMBIGUOUS~2015-12-12 04:34:42
+Unauthorized_access~AMBIGUOUS~2015-12-12 04:34:50
+Unauthorized_access~AMBIGUOUS~2015-12-12 04:34:54
+Unauthorized_access~AMBIGUOUS~2015-12-12 04:40:00
+Login_success~1~2015-12-12 04:58:59
+Signed_out~AMBIGUOUS~2015-12-12 04:59:26
+Login_success~1~2015-12-12 05:15:27
